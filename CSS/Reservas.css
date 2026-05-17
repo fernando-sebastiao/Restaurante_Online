@@ -1,0 +1,121 @@
+.reservas-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.panel {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 24px;
+  background: var(--white);
+}
+
+.panel h2 {
+  margin: 0 0 22px;
+  font-size: 16px;
+}
+
+.filters {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 22px;
+}
+
+.chip {
+  padding: 9px 14px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.chip.active {
+  color: var(--white);
+  background: var(--orange);
+  border-color: var(--orange);
+}
+
+.tables {
+  max-height: 500px;
+  overflow: auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  padding-right: 6px;
+}
+
+.tables article {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 18px;
+}
+
+.tables h3,
+.tables p {
+  margin: 0 0 8px;
+}
+
+.tables p,
+.tables span {
+  color: var(--muted);
+}
+
+.tables strong {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 6px 10px;
+  border-radius: 5px;
+  color: #16864a;
+  background: #ddf8e9;
+  font-size: 12px;
+}
+
+.tables .reserved {
+  opacity: .58;
+}
+
+.tables .reserved strong {
+  color: #b35050;
+  background: #ffe5e5;
+}
+
+.reservation-side {
+  display: grid;
+  gap: 24px;
+}
+
+.form-panel {
+  display: grid;
+  gap: 16px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.info-box {
+  padding: 24px;
+  border-radius: 4px;
+  background: #eef7ff;
+  color: #363a3d;
+}
+
+.info-box h3 {
+  margin: 0 0 12px;
+}
+
+.info-box p {
+  margin: 6px 0;
+}
+
+@media (max-width: 900px) {
+  .reservas-layout,
+  .tables,
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}

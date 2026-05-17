@@ -1,0 +1,78 @@
+.menu-section {
+  margin-top: 44px;
+}
+
+.menu-section h2 {
+  margin: 0 0 24px;
+  color: var(--gold);
+  font-size: 30px;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.menu-grid.compact {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 720px;
+}
+
+.dish-card {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--white);
+}
+
+.dish-card img {
+  width: 100%;
+  aspect-ratio: 16 / 8;
+  object-fit: cover;
+}
+
+.badge {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  padding: 7px 10px;
+  border-radius: 4px;
+  background: var(--orange);
+  color: var(--white);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.dish-body {
+  padding: 24px;
+}
+
+.dish-body h3 {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  margin: 0 0 24px;
+  font-size: 20px;
+  line-height: 1.35;
+}
+
+.dish-body h3 span {
+  color: var(--gold);
+  white-space: nowrap;
+}
+
+.dish-body p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+@media (max-width: 900px) {
+  .menu-grid,
+  .menu-grid.compact {
+    grid-template-columns: 1fr;
+    max-width: none;
+  }
+}

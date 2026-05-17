@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Reserve sua mesa no Sabor & Arte e garanta uma experiência gastronômica inesquecível com atendimento cuidadoso." />
+    <title>Sabor & Arte | Reservas</title>
+    <link rel="stylesheet" href="../CSS/shared.css" />
+    <link rel="stylesheet" href="../CSS/Reservas.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav">
+        <a class="brand" href="Home.html"
+          ><span class="brand-icon">🍴</span> Sabor & Arte</a
+        >
+        <div class="nav-links">
+          <a href="Home.html">Início</a>
+          <a href="Menu.html">Menu</a>
+          <a href="Testemunhos.html">Testemunhos</a>
+          <a class="active" href="Reservas.html">Reservas</a>
+          <a href="Sobre.html">Sobre</a>
+          <a href="Contactos.html">Contactos</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="page">
+      <section class="page-title">
+        <h1>Reservas</h1>
+        <p>Reserve sua mesa e garanta uma experiência inesquecível.</p>
+      </section>
+
+      <section class="reservas-layout">
+        <div class="panel">
+          <h2>Mesas Disponíveis</h2>
+          <div class="filters">
+            <a class="chip active" href="#">Todas</a>
+            <a class="chip" href="#">2 pessoas</a>
+            <a class="chip" href="#">4 pessoas</a>
+            <a class="chip" href="#">6+ pessoas</a>
+          </div>
+          <div class="tables">
+            <article>
+              <h3>Mesa 1</h3>
+              <p>Janela</p>
+              <span>2 pessoas</span><strong>Disponível</strong>
+            </article>
+            <article>
+              <h3>Mesa 2</h3>
+              <p>Central</p>
+              <span>2 pessoas</span><strong>Disponível</strong>
+            </article>
+            <article>
+              <h3>Mesa 3</h3>
+              <p>Janela</p>
+              <span>4 pessoas</span><strong>Disponível</strong>
+            </article>
+            <article class="reserved">
+              <h3>Mesa 4</h3>
+              <p>Central</p>
+              <span>4 pessoas</span><strong>Reservada</strong>
+            </article>
+            <article>
+              <h3>Mesa 5</h3>
+              <p>Privado</p>
+              <span>6 pessoas</span><strong>Disponível</strong>
+            </article>
+            <article>
+              <h3>Mesa 6</h3>
+              <p>Privado</p>
+              <span>6 pessoas</span><strong>Disponível</strong>
+            </article>
+            <article>
+              <h3>Mesa 8</h3>
+              <p>Terraço</p>
+              <span>4 pessoas</span><strong>Disponível</strong>
+            </article>
+            <article class="reserved">
+              <h3>Mesa 9</h3>
+              <p>Salão Principal</p>
+              <span>8 pessoas</span><strong>Reservada</strong>
+            </article>
+          </div>
+        </div>
+
+        <div class="reservation-side">
+          <form class="panel form-panel">
+            <h2>Dados da Reserva</h2>
+            <label
+              >Nome Completo<input type="text" placeholder="Seu nome"
+            /></label>
+            <label
+              >Email<input type="email" placeholder="seu@email.com"
+            /></label>
+            <label>Telefone<input type="tel" placeholder="929516315" /></label>
+            <div class="form-row">
+              <label>Data<input type="date" /></label>
+              <label>Horário<input type="time" /></label>
+            </div>
+            <label
+              >Número de Pessoas<input type="number" min="1" value="2"
+            /></label>
+            <label
+              >Número da Mesa<input type="number" min="1" max="9" value="2"
+            /></label>
+            <a class="btn primary full" href="Contactos.html"
+              >Confirmar Reserva</a
+            >
+          </form>
+
+          <aside class="info-box">
+            <h3>Informações Importantes:</h3>
+            <p>Reservas devem ser feitas com 24h de antecedência.</p>
+            <p>Tolerância de 15 minutos após o horário reservado.</p>
+            <p>Cancelamentos devem ser feitos com 12h de antecedência.</p>
+            <p>Entre em contato para grupos acima de 8 pessoas.</p>
+          </aside>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
